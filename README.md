@@ -1,6 +1,6 @@
 # Sistema de Gestión de Inventario - Constructora Esquema
 
-Proyecto en PHP puro (vanilla) + MySQL para gestionar el inventario de materiales de una empresa constructora.
+Proyecto en PHP puro (vanilla) + MySQL (XAMPP) + CMD para gestionar el inventario de materiales de una empresa constructora.
 
 ## Funcionalidades
 
